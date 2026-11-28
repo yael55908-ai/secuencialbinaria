@@ -22,7 +22,7 @@ Dos programas en Java que implementan métodos de búsqueda en arreglos:
 ## Cómo clonar
 
 ```bash
-git clone https://github.com/TU-USUARIO/TU-REPOSITORIO.git
+git https://github.com/yael55908-ai/secuencialbinaria
 cd TU-REPOSITORIO/busqueda-secuencial-binaria
 ```
 
